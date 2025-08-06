@@ -1,0 +1,5 @@
+{
+  "name": "Physics Socrates Chatbot",
+  "description": "An interactive chatbot that uses the Socratic method to help students study for physics tests by asking guiding questions instead of giving direct answers.",
+  "requestFramePermissions": []
+}
